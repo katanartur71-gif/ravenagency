@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /spasibo.html
+
+Sitemap: https://www.ravenagency.ru/sitemap.xml
